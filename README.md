@@ -49,3 +49,8 @@ Teradata · Databricks · PySpark · Delta Lake · Databricks Workflows · Power
 1. Configure Teradata and Databricks credentials via secret scope
 2. Run the Bronze → Silver → Gold notebooks or workflow
 3. Connect Power BI to the Gold SQL warehouse
+
+## Power BI Dashboard
+<img width="1070" height="554" alt="image" src="https://github.com/user-attachments/assets/06dc40ce-04ac-4a03-93d8-2372610d0134" />
+
+
